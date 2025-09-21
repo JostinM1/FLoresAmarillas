@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Flores Amarillas - Feliz día</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="card" role="main">
+    <header>
+      <div>
+        <h1>Flores Amarillas</h1>
+        <p class="lead">Yo tu amor Jostin te envía flores y un mensaje especial: <strong>Feliz día</strong></p>
+      </div>
+      <div class="controls">
+        <button id="sendBtn" type="button">Enviar flores</button>
+        <button id="surpriseBtn" class="ghost" type="button">Sorpresa</button>
+      </div>
+    </header>
+
+    <div class="message">
+      <h2 id="bigMsg">Feliz día 💛</h2>
+      <p id="subMsg">Que tu sonrisa brille tanto como estas flores.</p>
+      <img class="flor-img" src="Flores Uma.png" alt="Flores amarillas">
+      
+        <!-- audio escondido -->
+    <audio id="song" src="Gustavo Cerati - Amor Amarillo (Official Audio)(MP3_160K).mp3"></audio>
+
+    <!-- botón sorpresa (inicia oculto) -->
+    <button id="playBtn" class="play-btn" style="display:none;">▶ Reproducir canción</button>
+
+    </div>
+
+    <div class="garden" id="garden" aria-hidden="true"></div>
+
+    <footer>Eres el amor de mi vida</footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
